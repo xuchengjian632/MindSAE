@@ -1,0 +1,37 @@
+# PyTorch (CUDA 12.4)
+torch==2.4.0+cu124
+torchvision==0.19.0+cu124
+torchaudio==2.4.0+cu124
+
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+accelerate==0.30.1
+braindecode==0.8.1
+dalle2-pytorch==1.15.6
+diffusers==0.27.2
+einops==0.8.0
+GitPython==3.1.43
+h5py==3.11.0
+hf_transfer==0.1.6
+huggingface-hub==0.24.3
+ipython==8.24.0
+ipywidgets==8.1.2
+matplotlib==3.8.4
+mne==1.5.1
+networkx==3.3
+numpy==1.24.4
+open-clip-torch==2.24.0
+open3d==0.16.0
+pandas==2.2.2
+pillow==10.3.0
+pytorch-warmup==0.2.0
+requests==2.31.0
+scikit-image==0.23.2
+scikit-learn==1.4.2
+scipy==1.13.0
+tensorboard==2.17.1
+timm==0.4.12
+tokenizers==0.19.1
+tqdm==4.66.2
+transformers==4.44.2
+zipp==3.18.1
